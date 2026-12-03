@@ -1,7 +1,7 @@
 ---
-title: "The Sacrificial Principle"
+title: "The Sacrificial Principle. Why One Must Fall So the Others Can Continue."
 date: 2026-02-06T07:00:56
-modified: 2026-09-03T06:00:48
+modified: 2026-12-03T11:48:33
 slug: the-sacrificial-principle
 lang: en
 type: post
@@ -9,6 +9,8 @@ status: publish
 wp_id: 1552
 url: https://blog.piinteract.org/the-sacrificial-principle/
 ---
+
+Why the system convicts the one who falls — and why the conviction keeps the system running
 
 “A banker is a fellow who lends you his umbrella when the sun is shining, but wants it back the minute it begins to rain.”
 
@@ -18,17 +20,13 @@ url: https://blog.piinteract.org/the-sacrificial-principle/
 
 Peter Senner co-created with Claude
 
-You don't have sufficient permissions to access this content.
+Every few decades, one player falls hard enough to be named. A court convicts, the press finds a face, the industry exhales. The fallen one did something that every survivor also does, only faster, louder or without anyone standing behind them. The verdict judges the person. It cannot judge the structure, because the structure is the thing that needs the verdict. One falls so the others can continue. And sometimes, when the fallen one comes back out, the people are already waiting again.
 
-Munich, 1872. Adele Spitzeder promises 10% interest—per month. Thousands invest. The “Dachauer Volksbank” grows exponentially. Two years later: collapse. Spitzeder convicted of fraud. Four years imprisonment.
+Munich, 1869. A failed actress, deep in debt, starts taking deposits in a hotel room. Adele Spitzeder promises interest by the month, not by the year: first ten percent, later eight. She pays it in advance. Bring 100 gulden, walk out with 20 — two months of returns, in hand, at the counter.
 
-The verdict stated: She took deposits, paid interest from new deposits, collapsed when inflow stopped.
+Three years later, around 32,000 customers have handed her their savings. Craftsmen, coachmen, washerwomen, farmers from around Dachau. The town calls it the “Dachauer Bank.” In November 1872 the inflow stops and the withdrawals start. When the books are opened, assets cover about fifteen percent of the claims.
 
-The same principle operated simultaneously in every bank.
-
-Fractional reserve banking functions structurally identically: deposits are lent out, interest paid from new business, stability depends on continuous trust. The difference? Banks had licenses. Spitzeder didn’t.
-
-Not the behavior distinguished them. The institutional position.
+The court judged a fraud. The structure it ran on was older than she was.
 
 The Acceleration Loop
 
@@ -227,22 +225,6 @@ The Priest of Nemi: How Success Creates Its Own Assassin
 Win the position. Guarantee your death. Repeat the Pattern forever.
 
 How Elon Musk Pumped a Memecoin Without Saying a Word—And Why No One Is at Fault
-
-The Cassandra Paradox
-
-Why truth-tellers get ignored until it’s too late
-
-The Jonah Paradox
-
-When successful warnings prove the prophet wrong
-
-Why Supposedly Equal Societies Generate Inequality
-
-Or: The Equality Paradox
-
-AI Alignment Trap: How AI Companies Get Stuck in Structure
-
- The Mousetrap   — Why asking AI how to align AI is the perfect paradox
 
 No results found.
 
