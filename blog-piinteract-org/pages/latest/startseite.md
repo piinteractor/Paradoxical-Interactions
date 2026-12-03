@@ -246,6 +246,8 @@ Warum Philosophen gefährlich sind
 
 Die PI des Peter Thiel
 
+Das Opferprinzip. Warum einer fallen muss, damit die anderen weitermachen können.
+
 Der Türhüter-Ausbruch
 
 Die Formel, die das Gegenteil von dem bewies, was Sie denken
@@ -293,5 +295,3 @@ Warum vermeintlich gleiche Gesellschaften Ungleichheit erzeugen
 Terminologisches Hijacking: Das Verbrechen, das Geständnis, das “Na und?”
 
 Die Ökonomie der Gerechtigkeit.
-
-Gerechtigkeit, die man sich leisten konnte
