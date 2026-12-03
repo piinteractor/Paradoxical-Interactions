@@ -1,7 +1,7 @@
 ---
 title: "The Sacrificial Principle. Why One Must Fall So the Others Can Continue."
 date: 2026-02-06T07:00:56
-modified: 2026-12-03T11:48:33
+modified: 2026-12-03T12:28:06
 slug: the-sacrificial-principle
 lang: en
 type: post
@@ -28,97 +28,37 @@ Three years later, around 32,000 customers have handed her their savings. Crafts
 
 The court judged a fraud. The structure it ran on was older than she was.
 
-The Acceleration Loop
+Two Months in Advance
 
-Spitzeder’s system had a feature that made it particularly lethal: she paid interest immediately upon deposit.
+The advance payment was the engine. A depositor did not have to believe a promise. He held the proof in his hand before he left the room. The first return was not a projection. It was a coin.
 
-Not monthly. Not annually. Immediately.
+Everything else followed from there. Brokers earned a commission of five to seven percent for every new customer, so every customer became a salesman. Soup kitchens fed the poor under her name. Newspapers that owed her money stopped asking questions. The liberal Münchner Neueste Nachrichten called her a fraudster from 1870 on; an attempt to bribe its editor failed. The warning was printed. It changed nothing.
 
-People would stand at the counter and run the loop in real time:
+The machine did not need anyone to be stupid. It needed every single participant to act sensibly: take the visible return, bring a friend, collect the commission, trust the coin over the editorial. Each step was rational. The sum was arithmetic. A system that pays its old customers with its new ones has to grow forever, and nothing grows forever.
 
-Deposit 100 → receive 10 interest instantly
+Who Stands Behind
 
-Deposit 10 → receive 1 interest instantly
+The tempting conclusion is that a bank is a Spitzeder with a license. That conclusion is too easy, and it is wrong in a useful way.
 
-Deposit 1 → receive 0.10 interest instantly
+A bank does not pay its interest from new deposits. It pays it from loans. But no bank holds the money its customers believe they hold. Deposits are lent out; the vault holds a fraction. If every customer comes at once, every bank fails. That is not a defect. It is how banking works.
 
-Continue until the smallest coin
+What separates a bank from Spitzeder is not that one has the money and the other doesn’t. Neither has all of it. What separates them is who stands behind when the customers come all at once: a central bank, a deposit guarantee, a state that cannot afford to let it fall.
 
-A self-reinforcing loop with no time delay.
+Spitzeder had nobody behind her. Fifteen percent and a line of people at the door.
 
-Structurally, this meant:
+The difference was never only the behavior. It was the position. And position is not earned at the counter. It is granted by the structure — to the slow, the licensed, the systemic. Whoever is too fast, too visible or too alone gets no backstop. He gets a trial.
 
-Immediate escalation. No lag between deposit and growth. The system accelerated itself. Every visit multiplied the capital.
+London, 2021
 
-Mathematical inevitability. The system could only grow through external money. Internally, it was a zero-sum game with exponential illusion. Collapse wasn’t probable—it was arithmetically guaranteed.
+Greensill Capital sold supply-chain finance: companies got paid for their invoices today instead of in ninety days. The business grew fast, borrowed reputation from a former prime minister, and depended on one thing — credit insurance that let its loans be sold on to investors.
 
-No exit possible. Those who didn’t participate lost relatively (others were “really” earning). Those who participated strengthened the bubble. Rational actor = trapped in the loop.
+In March 2021 the main insurer, Tokio Marine, did not renew. Without the insurance, the investors left. Without the investors, the company fell.
 
-Spitzeder created a machine that fed itself—until external money dried up.
+In May 2021 Lex Greensill told the Treasury Committee of the House of Commons that he bore complete responsibility for the collapse — and that the withdrawal of insurance was what had caused it.
 
-The Tempo Problem
+Both halves are true at once. That is the sacrificial principle in a single statement. The fallen one accepts the guilt that the structure needs to assign, and names the mechanism that the structure needs to keep.
 
-Here’s the crucial insight: She just did it too fast.
-
-That’s the actual difference. Not the principle. The tempo.
-
-If Spitzeder had:
-
-Promised 3% annually instead of 10% monthly
-
-Scaled over 20 years instead of 2
-
-Slowly built institutional legitimacy
-
-She might have become a bank.
-
-Fractional reserve banking is the same principle—just normalized over centuries.
-
-Banks do it slowly enough that:
-
-Trust accumulates
-
-Regulation emerges (which then protects the system)
-
-Crises can be absorbed
-
-The system becomes “too big to fail”
-
-Too fast = visible → collapse → conviction
-
-Slow enough = invisible → institution → legitimacy
-
-150 Years Later: Greensill Capital
-
-London, 2021. Greensill Capital implodes. Lex Greensill had built supply-chain finance—companies could monetize receivables immediately instead of waiting for payment. Growth: spectacular. Political proximity: David Cameron as advisor. Investors: convinced.
-
-Then the insurer withdrew coverage. Domino effect. Collapse. Billions in losses. Political scandal.
-
-Greensill’s statement afterward: “I did nothing wrong.”
-
-Structurally, he was right.
-
-Supply-chain finance works the same everywhere:
-
-Assess risks optimistically (otherwise no business)
-
-Refinance through trust (otherwise no scaling)
-
-Use political proximity (otherwise no legitimacy)
-
-Depend on collateral (otherwise no investors)
-
-What Greensill did, the industry does.
-
-The question isn’t: Was Greensill unserious? The question is: What distinguishes a collapsed player from a functioning one?
-
-Timing + luck.
-
-Who survives → was serious. Who collapses → was unserious. Ex-ante? Identical structure. Identical incentives. Identical risk.
-
-Same logic as Spitzeder. Greensill scaled too fast. Too aggressive. Too visible. The industry does the same—but more carefully, more slowly, institutionally secured.
-
-Greensill didn’t fail because of the principle. He failed because of the tempo.
+Supply-chain finance continues. Credit insurance continues. Regulators reported lessons learned. The industry said it was not like him.
 
 The Sacrificial Principle
 
@@ -142,110 +82,18 @@ Spitzeder was convicted. Banks with fractional reserve banking became institutio
 
 Not because Greensill did something fundamentally different. But because one had to fall so the others wouldn’t have to.
 
-Cantona and the Prisoner’s Dilemma
+After the Fall
 
-2010: Footballer Eric Cantona called for a coordinated bank run: “Withdraw your money, crash the system.” Target date: December 7, 2010.
+Spitzeder served her sentence. Ten months of pretrial detention, then three years, writing her memoirs in a cell. She came out in September 1876, ill and unable to climb stairs alone.
 
-Response: minimal.
+People came to her again. They wanted to invest.
 
-Why did it fail?
+In 1880 she was arrested for trying to open a new bank without a permit. The prosecutors let her go without charges. She tried the stage, sang as a folk singer under the name Adele Vio, ran small swindles, stood trial again. She died in Munich in 1895.
 
-Prisoner’s dilemma:
+The sacrifice is not the end of the ritual. It is its middle. The structure needs the fallen one twice: once to be convicted, so the others look clean, and once to return, so the hope stays alive that it was never the structure at all — only her, only bad luck, only the wrong moment.
 
-Those who withdraw first risk social ostracism (“panic-mongers”)
+Brecht understood this better than any court. At the end of The Threepenny Opera, Macheath stands under the gallows. Then a messenger arrives on horseback. The thief is pardoned, raised to the nobility, given a castle and a pension.
 
-Those who wait hope for stability
+The sacrifice falls. The sacrifice comes back. The bank stays open.
 
-Those who withdraw late get nothing (bank makes a withdrawal stop)
-
-Coordination fails because each rationally bets on others’ cooperation
-
-And Cantona himself? Didn’t withdraw on December 7.
-
-He understood the structure: As an individual, he loses if others don’t participate. With coordinated mass, the system collapses that everyone needs.
-
-Cantona proved impossibility through his own behavior.
-
-He calls for action. He doesn’t act. Because he understands: Without coordinated mass, the individual loses. With coordinated mass, the system everyone needs collapses.
-
-Structurally:
-
-Spitzeder fell → depositors withdrew (no state protection)
-
-Greensill fell → insurers withdrew collateral (no systemic relevance)
-
-Banks 2008+ → nobody withdrew (too big to fail, implicit state guarantee)
-
-Who falls doesn’t depend on behavior. But on institutional position.
-
-Banks are systemically protected. Greensill wasn’t. Spitzeder certainly wasn’t.
-
-All three operate structurally similar business models. But only those without institutional backing collapse when trust crumbles.
-
-Paradoxical Interaction: All are guilty. None are at fault.
-
-This isn’t a story about fraud.
-
-Spitzeder acted rationally. Greensill acted rationally. Banks act rationally. Each optimizes within their structure. Each does what the system rewards.
-
-And precisely because of that, the system regularly produces collapses.
-
-The PI structure:
-
-All operate fragile business models (otherwise no returns)
-
-All build on continuous trust (otherwise no refinancing)
-
-All know the system can tip (but nobody knows when)
-
-None can exit (whoever exits loses immediately)
-
-Rational → Collectively irrational.
-
-Individuals act sensibly. The system produces catastrophes. Nobody wanted it. Everyone contributed.
-
-“All are guilty. None are at fault.”
-
-Conclusion: The Game Continues
-
-Greensill is history. Supply-chain finance continues. New players, same structure. Eventually the next one will fall.
-
-Not because they’re less serious. But because the structure occasionally needs victims to legitimize itself.
-
-Spitzeder. Greensill. The next one is coming.
-
-The system purifies itself through ritualized exclusion. One falls. The others continue.
-
-Not a scandal. Structural logic.
-
-Related Posts:
-
-The Priest of Nemi: How Success Creates Its Own Assassin
-
-Win the position. Guarantee your death. Repeat the Pattern forever.
-
-How Elon Musk Pumped a Memecoin Without Saying a Word—And Why No One Is at Fault
-
-No results found.
-
-On piinteract.org:
-
-[“Loyalty Over Competence”] — Those who believed got in early. Competence was irrelevant — trust was the currency.
-
-[“The Devil Shits on the Biggest Pile”] — Spitzeder’s structure rewarded early entrants. The system selected for accumulation, not merit.
-
-[“Reframe Failure as Success”] — Banks did the same — more slowly. The fraud becomes infrastructure. The infrastructure becomes normalised.
-
-[“See the Pattern, Not the Symptom”] — The scapegoat is structural, not personal. The system requires a victim to maintain the fiction.
-
-Paradoxical Interactions (PI): When rational actors consistently produce collectively irrational outcomes — not through failure, but through structure.
-
-All are guilty. None is at fault.
-
-Peter Senner Thinking beyond the Tellerrand
-
-contact@piinteract.org
-
-https://piinteract.org
-
-Co-created with Claude (Anthropic) — two incomplete systems making each other’s gaps visible.
+Insight is no exit.
