@@ -246,7 +246,7 @@ The PI of Peter Thiel
 
 The Formula That Proved the Opposite of What You Think
 
-The Sacrificial Principle
+The Sacrificial Principle. Why One Must Fall So the Others Can Continue.
 
 The Doorkeeper Breakout
 
