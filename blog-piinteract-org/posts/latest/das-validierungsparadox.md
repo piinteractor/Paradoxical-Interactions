@@ -592,6 +592,8 @@ Verwandt:
 
 
 
+Das Opferprinzip. Warum einer fallen muss, damit die anderen weitermachen können.
+
 Das Validierungsparadox: Ein Tauchgang in die Tiefe.
 
 Der große Fang — oder warum vom Traum nur die Gräten blieben.
@@ -613,8 +615,6 @@ Das fehlende Organ – Wenn der Teil des Gehirns fehlt, der erkennen würde, das
 Die PI der Mathematik – Oder: Warum jede Schließung den Raum sprengt, den sie sichern will.
 
 Der Helfer-Industrie-Bug – Warum die gute Tat es sich nicht leisten kann, erfolgreich zu sein
-
-PI, KI & Ich – Das Navigations-Paradox. Warum private KI-Nutzung keine bessere Gesellschaft macht.
 
 Nichts gefunden
 
