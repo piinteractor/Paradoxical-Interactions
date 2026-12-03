@@ -1,7 +1,7 @@
 ---
 title: "Le principe sacrificiel. Pourquoi l’un doit tomber pour que les autres continuent."
 date: 2026-02-06T07:00:56
-modified: 2026-12-03T13:58:15
+modified: 2026-12-03T14:03:43
 slug: le-principe-sacrificiel
 lang: fr
 type: post
