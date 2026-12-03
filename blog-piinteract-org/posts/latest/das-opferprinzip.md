@@ -1,7 +1,7 @@
 ---
 title: "Das Opferprinzip. Warum einer fallen muss, damit die anderen weitermachen können."
 date: 2026-02-06T07:00:56
-modified: 2026-12-03T14:50:11
+modified: 2026-12-03T16:48:08
 slug: das-opferprinzip
 lang: de
 type: post
@@ -20,19 +20,19 @@ Warum das System den verurteilt, der fällt — und warum das Urteil das System 
 
 Immer wieder fällt einer so tief, dass er einen Namen erhält. Ein Gericht verurteilt, die Presse hat ein Gesicht, die Branche atmet auf. Der Gefallene hat getan, was jeder Überlebende auch tut, nur schneller, lauter oder ohne jemanden, der hinter ihm steht. Das Urteil richtet die Person. Die Struktur kann es nicht richten, denn die Struktur ist es, die das Urteil dringend braucht. Einer muss fallen, damit die anderen weitermachen können. Und manchmal, wenn der Gefallene wieder herauskommt, stehen die Leute schon wieder parat.
 
-München, 1869. Eine abgehalfterte Schauspielerin, tief verschuldet, nimmt in einem Hotelzimmer Spareinlagen an. Adele Spitzeder verspricht Zinsen pro Monat, nicht pro Jahr: erst zehn Prozent, später acht. Sie zahlt sie im Voraus. Wer 100 Gulden einzahlt, geht mit 20 wieder hinaus — zwei Monatszinsen, bar auf die Hand, am Schalter.
+München, 1869. Eine abgehalfterte Schauspielerin, tief verschuldet, nimmt in einem Hotelzimmer Spareinlagen an. Adele Spitzeder verspricht Zinsen pro Monat, nicht pro Jahr: anfangs zehn Prozent, später acht. Verzinsung im Voraus. Wer 100 Gulden einzahlt, geht mit 20 wieder hinaus — zwei Monatszinsen, bar auf die Hand, am Schalter.
 
 Drei Jahre später haben ihr rund 32.000 Kunden ihre Ersparnisse anvertraut. Handwerker, Droschkenkutscher, Waschfrauen, Bauern aus der Dachauer Gegend. Die Stadt nennt das Ganze die „Dachauer Bank“. Im November 1872 versiegt der Geldfluss, und die Abhebungen beginnen. Als man die Bücher öffnet, decken die Werte etwa fünfzehn Prozent der Forderungen.
 
-Das Gericht verhandelte über einen Betrug. Die Struktur, auf der er basierte, gab es jedoch schon viel länger.
+Das Gericht verhandelte über einen Betrug. Die Struktur, auf der er basierte, existierte jedoch schon viel länger.
 
 Zwei Monate im Voraus
 
-Die Vorauszahlung war der Motor. Ein Einzahler musste nicht groß vertrauan. Er hielt den Beweis in der Hand, bevor er wieder raus ging. Die erste Auszahlung war kein leeres Versprechen. Sie war eine Garantie.
+Die Vorauszahlung war der Motor. Ein Einzahler musste nicht groß vertrauen. Er hatte den Beweis in der Hand, bevor er wieder ging. Die erste Auszahlung war kein leeres Versprechen. Sie war eine Garantie.
 
-Alles Weitere folgte daraus. Vermittler kassierten fünf bis sieben Prozent Provision für jeden neuen Kunden, also wurde jeder Kunde zum Verkäufer. Volksküchen speisten die Armen unter ihrem Namen. Zeitungen, die ihr Geld schuldeten, hörten auf zu fragen. Die liberalen Münchner Neuesten Nachrichten nannten sie ab 1870 eine Betrügerin; der Versuch, den Chefredakteur zu bestechen, scheiterte. Die Warnung stand schwarz auf weiß in der Zeitung. Das änderte nichts.
+Alles Weitere folgte daraus. Vermittler kassierten fünf bis sieben Prozent Provision für jeden neuen Kunden, also wurde jeder Kunde zum Verkäufer. Volksküchen speisten die Armen unter ihrem Namen. Zeitungen, die ihr Geld schuldeten, hörten auf zu fragen. Die liberalen Münchner Neuesten Nachrichten nannten sie ab 1870 eine Betrügerin; der Versuch, den Chefredakteur zu bestechen, scheiterte. Die Warnung stand schwarz auf weiß in der Zeitung. Das änderte nur nichts.
 
-Die Maschine brauchte niemanden, der dumm war. Sie benötigte nur das vernünftige Handeln des Einzelnen: die sichtbare Rendite nehmen, einen Freund mitbringen, die Provision einstreichen, der Auszahlung mehr trauen als dem Leitartikel. Jeder Schritt war rational. Die Summe war Arithmetik. Ein System, das alte Kunden mit dem Geld neuer bezahlt, muss ewig wachsen, aber nichts wächst ewig.
+Die Maschine brauchte niemanden, der dumm war. Sie benötigte nur das vernünftige Handeln jedes Einzelnen: die sichtbare Rendite nehmen, einen Freund mitbringen, die Provision einstreichen, der Auszahlung mehr trauen als der Schlagzeile. Jeder Schritt war rational. Die Summe war Arithmetik. Ein System, das alte Kunden mit dem Geld neuer bezahlt, muss ewig wachsen; nur wächst nichts ewig.
 
 Was steckt dahinter
 
