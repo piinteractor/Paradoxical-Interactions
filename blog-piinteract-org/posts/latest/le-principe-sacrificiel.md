@@ -16,7 +16,7 @@ Pourquoi le système condamne celui qui tombe — et pourquoi la condamnation fa
 
 — Bertolt Brecht, L’Opéra de quat’sous (1928)
 
-6. février 2026
+6 février 2026
 
 Toutes les quelques décennies, quelqu’un tombe d’assez haut pour recevoir un nom. Un tribunal condamne, la presse trouve un visage, la branche respire. Celui qui est tombé a fait ce que font tous les survivants, seulement plus vite, plus fort, ou sans personne derrière lui. Le verdict juge la personne. Il ne peut pas juger la structure, puisque c’est la structure qui a besoin du verdict. L’un tombe pour que les autres continuent. Et parfois, quand celui qui est tombé ressort, les gens l’attendent déjà.
 
