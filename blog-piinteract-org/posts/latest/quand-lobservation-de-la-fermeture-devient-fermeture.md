@@ -27,7 +27,7 @@ Vous n’avez pas les autorisations nécessaires pour accéder à ce contenu.
 
 
 
-« On peut définir le coiffeur comme . La question est : le coiffeur se rase-t-il lui-même ? »
+« On peut définir le coiffeur comme < quelqu’un qui rase tous ceux qui ne se rasent pas eux-mêmes, et uniquement ceux-là >. La question est : le coiffeur se rase-t-il lui-même ? »
 
 — Bertrand Russell
 
