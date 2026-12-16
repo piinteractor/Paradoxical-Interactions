@@ -11,6 +11,7 @@ url: https://blog.piinteract.org/de/wenn-der-protest-die-schwaeche-offenbart/
 ---
 
 „Die Dame protestiert zu viel, mich dünkt.”
+
 — Shakespeare, Hamlet
 
 3. Februar 2026
