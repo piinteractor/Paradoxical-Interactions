@@ -592,6 +592,8 @@ Verwandt:
 
 
 
+Das Rennen mit angezogener Handbremse. Jeder verlangt, dass der andere zuerst bremst.
+
 Das Opferprinzip. Warum einer fallen muss, damit die anderen weitermachen können.
 
 Das Validierungsparadox: Ein Tauchgang in die Tiefe.
@@ -601,8 +603,6 @@ Der große Fang — oder warum vom Traum nur die Gräten blieben.
 Das Quiz, das niemals endet
 
 Das Foucaultsche Pendel. Das physikalische Axiom der Sichtbarkeit.
-
-Das Rennen mit angezogener Handbremse. Jeder verlangt, dass der andere zuerst bremst.
 
 Die Grenze der Struktur. Warum die Singularität keine Paradoxe Interaktion kennt.
 
