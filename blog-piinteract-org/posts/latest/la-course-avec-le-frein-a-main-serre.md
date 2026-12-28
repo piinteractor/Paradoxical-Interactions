@@ -1,7 +1,7 @@
 ---
 title: "La course avec le frein à main serré. Chacun réclame le freinage — dans la voiture d’à côté."
 date: 2026-09-19T14:51:41
-modified: 2026-12-28T09:48:25
+modified: 2026-12-28T10:06:43
 slug: la-course-avec-le-frein-a-main-serre
 lang: fr
 type: post
@@ -62,9 +62,7 @@ Mise à jour : le chaise reste vacant
 
 Quelques jours après la publication de l’essai, la réponse est tombée. Lorsqu’on lui a demandé si l’IA pouvait anéantir l’humanité, Trump a répondu par la négative — sa préoccupation, a-t-il déclaré, était de ne pas se faire distancer par la Chine, et non de ralentir le rythme. « Nous devançons la Chine dans le domaine de l’IA… celui qui dominera l’IA sera le vainqueur. » La condition préalable à la troisième étape — un gouvernement disposé à coordonner, ou du moins à permettre la coordination — n’a pas été remplie. Elle a été rejetée, publiquement, par la seule autorité qui aurait pu la superviser. La deuxième étape, qui nécessitait précisément cette exemption antitrust, perd son fondement à ce moment précis.
 
-La lacune du plan n’attend plus de réponse. Elle en a une. La réponse est non.
-
- 
+La lacune du plan n’attend plus de réponse. Elle en a une. La réponse est non. 
 
  
 
@@ -80,7 +78,7 @@ L’idée qui reste
 
 L’hypocrisie est rarement voulue. Elle n’arrive, souvent, que comme un résultat.
 
-Articles liés
+Articles connexes
 
 « Le pouvoir évolue plus rapidement que l’alignement »
 
@@ -126,7 +124,7 @@ Interactions Paradoxales (PI) : Quand des acteurs rationnels produisent systéma
 
 Tous sont coupables. Personne n’y peut rien.
 
-Peter Senner — Penser au delà du Tellerrand
+Peter Senner — Penser au-delà du Tellerrand
 
 contact@piinteract.org
 
