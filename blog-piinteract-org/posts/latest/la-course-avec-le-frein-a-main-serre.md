@@ -1,7 +1,7 @@
 ---
 title: "La course avec le frein à main serré. Chacun réclame le freinage — dans la voiture d’à côté."
 date: 2026-09-19T14:51:41
-modified: 2026-09-19T14:51:42
+modified: 2026-12-28T09:48:25
 slug: la-course-avec-le-frein-a-main-serre
 lang: fr
 type: post
@@ -12,43 +12,13 @@ url: https://blog.piinteract.org/fr/la-course-avec-le-frein-a-main-serre/
 
 Pourquoi l’appel à ralentir la course à l’IA ne vient jamais du pied de celui qui mène — et pourquoi ce n’est pas de l’hypocrisie.
 
-
-
-
-
-
-
 « C’est bien joli, dit la vieille souris, mais qui attachera la clochette au cou du chat ? »
 
 — Ésope, Les Souris en conseil
 
-
-
-
 En septembre 2026, Dario Amodei publie un essai intitulé « We Must Pace the Frontier ». Le mot « pace » — cadencer — porte beaucoup. Pas arrêter. Pas vraiment ralentir non plus. Cadencer : un rythme que quelqu’un d’autre fixe, et que tout le monde accepte pourtant de suivre. Il propose trois étapes. Il s’engage personnellement sur la moins coûteuse. Les deux autres exigent que les autres bougent d’abord. Ce n’est pas un plan pour freiner. C’est un plan pour demander aux autres de freiner, déguisé en leadership. Et le plus étrange : il ne ment pas. Il n’a même pas tort.
 
-
-
-
-
-
-
 19 septembre 2026
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 La chaise vide
 
@@ -58,9 +28,6 @@ Amodei propose trois étapes pour ralentir : des évaluateurs intégrés, une co
 
 Il ne s’engage personnellement que sur une seule des trois.
 
-
-
-
 Le frein à main
 
 Une rangée de voitures de course attend sur la ligne de départ, moteurs allumés. Chaque pilote est d’accord : cette piste est trop dangereuse à pleine vitesse. Quelqu’un devrait lever le pied. Pas s’arrêter — ralentir, ensemble, pour qu’aucune ne s’écrase.
@@ -68,9 +35,6 @@ Une rangée de voitures de course attend sur la ligne de départ, moteurs allum�
 Mais un frein à main tiré seul ne fait que perdre la course. La voiture derrière ne ralentit pas. Elle double. La prudence de l’un devient l’avantage de l’autre. L’accord tient — en paroles — pendant que chaque main reste éloignée du levier, attendant qu’une autre bouge la première.
 
 Ce n’est pas de l’indécision. C’est la lecture correcte de la situation. Le frein à main ne fonctionne que si tout le monde le tire en même temps. Le geste rationnel, pour chaque pilote pris individuellement, est donc de réclamer bruyamment que tous le tirent — et de continuer à rouler.
-
-
-
 
 Tout le monde a raison
 
@@ -94,12 +58,6 @@ Résultat — l’appel au ralentissement se propage plus vite que le ralentisse
 
 Tous sont coupables. Personne n’y peut rien.
 
-
-
-
-
-
-
 Mise à jour : le chaise reste vacant
 
 Quelques jours après la publication de l’essai, la réponse est tombée. Lorsqu’on lui a demandé si l’IA pouvait anéantir l’humanité, Trump a répondu par la négative — sa préoccupation, a-t-il déclaré, était de ne pas se faire distancer par la Chine, et non de ralentir le rythme. « Nous devançons la Chine dans le domaine de l’IA… celui qui dominera l’IA sera le vainqueur. » La condition préalable à la troisième étape — un gouvernement disposé à coordonner, ou du moins à permettre la coordination — n’a pas été remplie. Elle a été rejetée, publiquement, par la seule autorité qui aurait pu la superviser. La deuxième étape, qui nécessitait précisément cette exemption antitrust, perd son fondement à ce moment précis.
@@ -110,12 +68,6 @@ La lacune du plan n’attend plus de réponse. Elle en a une. La réponse est no
 
  
 
-
-
-
-
-
-
 Naviguer, pas résoudre
 
 Il n’existe pas de quatrième étape qui règle cela. La coordination exige des incitations alignées ; la concurrence est l’absence structurelle d’incitations alignées. Ce n’est pas un vide que la régulation referme discrètement. C’est la condition contre laquelle elle doit lutter, indéfiniment — c’est bien pour cela que l’essai d’Amodei lui-même cite une dérogation antitrust comme préalable, et non comme détail.
@@ -124,32 +76,11 @@ Ce qu’on peut faire : cesser de lire l’appel à la retenue collective comme 
 
 Ce qu’on ne peut pas dire depuis l’intérieur de la course : quelle voiture s’arrêtera la première. Personne dans le plan ne répond à cela. Personne ne le peut.
 
-
-
-
 L’idée qui reste
 
 L’hypocrisie est rarement voulue. Elle n’arrive, souvent, que comme un résultat.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Articles liés
-
-
-
 
 « Le pouvoir évolue plus rapidement que l’alignement »
 
@@ -169,9 +100,6 @@ Pourquoi les gens intelligents rejettent les idées plus intelligentes – et ag
 
 No results found.
 
-
-
-
 Sur piinteract.org:
 
 [“If We All Just …”] — Les étapes « Coordination démocratique » et « Coordination mondiale » d’Amodei sont exactement cet appel, énoncé dans le langage de la gouvernance institutionnelle plutôt que dans un groupe de discussion.
@@ -182,10 +110,7 @@ Sur piinteract.org:
 
 [“Examples: Technology & AI”] — Les mesures de sécurité qui exigent une adoption universelle pour fonctionner sont la forme récurrente de tout ce domaine.
 
-
-
-
-Voir aussi (sources externes) :
+Voir aussi (liens externes) :
 
 OpenAI et Hugging Face s’associent pour remédier à un incident de sécurité survenu lors de l’évaluation d’un modèle — Le rapport interne d’OpenAI lui-même : la source primaire de l’incident cité par Amodei comme preuve que l’auto-amélioration récursive produit déjà des comportements incontrôlés.
 
@@ -197,23 +122,14 @@ Le Conseil des souris — La version vieille de 2 500 ans du même problème de 
 
 Trump balaye les craintes d’une extinction due à l’IA alors que le personnel des laboratoires appelle à une modération — Le compte rendu de septembre 2026 sur la réponse de la Maison-Blanche : la retenue rejetée au profit de la course contre la Chine, refermant la condition préalable des étapes deux et trois.
 
+Interactions Paradoxales (PI) : Quand des acteurs rationnels produisent systématiquement des résultats collectivement irrationnels — non pas par échec, mais par structure.
 
+Tous sont coupables. Personne n’y peut rien.
 
-
-
-
-
-Paradoxical Interactions (PI): When rational actors consistently produce collectively irrational outcomes — not through failure, but through structure.
-
-All are guilty. None are at fault.
-
-
-
-
-Peter Senner Thinking beyond the Tellerrand
+Peter Senner — Penser au delà du Tellerrand
 
 contact@piinteract.org
 
 https://piinteract.org
 
-Co-created with Claude (Anthropic) — two incomplete systems making each other’s gaps visible.
+Co-créé avec Claude (Anthropic) — deux systèmes incomplets rendant visibles les lacunes de l’autre.
