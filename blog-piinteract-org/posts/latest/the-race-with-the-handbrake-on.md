@@ -1,7 +1,7 @@
 ---
 title: "The Race With the Handbrake On. Everyone Wants the Other Driver to Brake First."
 date: 2026-09-19T14:51:41
-modified: 2026-11-26T18:53:07
+modified: 2026-12-28T09:28:31
 slug: the-race-with-the-handbrake-on
 lang: en
 type: post
@@ -97,12 +97,6 @@ Pacing the Frontier — signatories and comments — The public record of the Ju
 Enabling Frontier Lab Collaboration to Mitigate AI Safety Risks — Peer-reviewed-adjacent analysis of the exact antitrust barrier that makes Amodei’s “Democratic Coordination” step legally uncertain without government intervention.
 
 The Mice in Council — The 2,500-year-old version of the same coordination problem.
-
-Update: Der Stuhl bleibt leer
-
-Wenige Tage nach Veröffentlichung des Essays kam die Antwort. Auf die Frage, ob KI die Menschheit auslöschen könne, sagt Trump: nein – seine Sorge sei, gegen China zu verlieren, nicht das Tempo zu drosseln. „We’re leading China in AI… whoever wins AI wins.” Die Vorbedingung von Schritt drei – eine Regierung, die koordinieren will oder zumindest Koordination erlaubt – ist nicht offengeblieben. Sie wurde abgelehnt, öffentlich, von der einzigen Instanz, die sie hätte kontrollieren können. Schritt zwei, der genau diese kartellrechtliche Ausnahme brauchte, verliert im selben Moment seine Grundlage.
-
-Die Lücke im Plan wartet nicht mehr auf eine Antwort. Sie hat eine. Die Antwort lautet Nein.
 
 Paradoxical Interactions (PI): When rational actors consistently produce collectively irrational outcomes — not through failure, but through structure.
 
