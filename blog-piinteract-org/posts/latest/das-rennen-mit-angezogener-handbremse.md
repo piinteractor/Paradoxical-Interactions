@@ -1,7 +1,7 @@
 ---
 title: "Das Rennen mit angezogener Handbremse. Jeder verlangt, dass der andere zuerst bremst."
 date: 2026-09-19T14:51:41
-modified: 2026-09-19T14:51:42
+modified: 2026-12-28T09:42:03
 slug: das-rennen-mit-angezogener-handbremse
 lang: de
 type: post
@@ -96,15 +96,15 @@ Warum kluge Menschen intelligentere Erkenntnisse ablehnen – und dabei intellig
 
 No results found.
 
-On piinteract.org:
+Auf piinteract.org:
 
-[“If We All Just …”] — Amodei’s Democratic and Global Coordination steps are exactly this appeal, issued in the language of institutional governance instead of a group chat.
+[„Wenn wir doch alle nur …“] — Amodei’s Democratic and Global Coordination steps are exactly this appeal, issued in the language of institutional governance instead of a group chat.
 
-[“Transparency Creates Trust”] — Embedded Evaluators promise visibility into a race no one can afford to lose. Visibility changes what gets shown, not whether the race continues.
+[„Transparenz schafft Vertrauen“] — Embedded Evaluators promise visibility into a race no one can afford to lose. Visibility changes what gets shown, not whether the race continues.
 
-[“Somebody Else’s Problem”] — Competitors, governments, and China are each the “somebody” the other two are waiting on.
+[„Das Andere-Leute-Problem“] — Competitors, governments, and China are each the “somebody” the other two are waiting on.
 
-[“Examples: Technology & AI”] — Safety measures that require universal adoption to work are the recurring shape of this entire domain.
+[“Beispiele: Technology & KI”] — Safety measures that require universal adoption to work are the recurring shape of this entire domain.
 
 See also (external links):
 
